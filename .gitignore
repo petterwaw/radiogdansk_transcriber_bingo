@@ -1,0 +1,20 @@
+# Pliki generowane w runtime
+transkrypcja.txt
+hasla_wykryte.csv
+run.log
+radio_chunks/
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Sekrety - NIGDY do repo (repo jest publiczne)
+.env
+.env.local

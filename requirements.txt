@@ -1,0 +1,3 @@
+faster-whisper
+anthropic
+# openai  # odkomentuj, jeśli w skrypcie ustawisz LLM_PROVIDER = "openai"
